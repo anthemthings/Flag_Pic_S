@@ -1,0 +1,59 @@
+Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+========================================================================
+
+
+WORK
+----
+- File: Saudi Armed Forces Flag - 1920x1080.png
+- Creator: anthemthings
+- Year: 2026
+- Resolution: 1920 × 1080 pixels
+
+
+ORIGINAL SOURCE
+---------------
+- Title: Saudi Armed Forces Flag.svg
+- Author: Cergun62
+- Source: Wikimedia Commons
+
+Original file:
+https://commons.wikimedia.org/wiki/File:Saudi_Armed_Forces_Flag.svg
+
+Original licence:  
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+https://creativecommons.org/licenses/by/4.0/
+
+
+MODIFICATIONS BY ME
+-------------------
+1. Created a 1920 × 1080 Saudi flag base.
+2. Resized the working image to 640 × 360 pixels.
+3. Expanded the canvas back to 1920 × 1080 pixels.
+4. Imported the original Saudi Armed Forces flag artwork into a separate layer.
+5. Extended the horizontal stripes by copying and repeating portions of the original colour bands.
+6. Combined and reformatted the layers into a 1920 × 1080 composition.
+
+
+ATTRIBUTION
+-----------
+The original Saudi Armed Forces flag artwork was created by Cergun62 and is available on Wikimedia Commons under CC BY 4.0.
+This work has been modified by anthemthings.
+The original author has not endorsed this modification or its use.
+
+
+LICENSING
+---------
+This derivative work is licensed under:
+Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+https://creativecommons.org/licenses/by-sa/4.0/
+The original Wikimedia contribution remains licensed under CC BY 4.0.
+My original contributions to this derivative work are licensed under CC BY-SA 4.0.
+Anyone redistributing or adapting this derivative must comply with the applicable original CC BY 4.0 terms and the CC BY-SA 4.0 terms governing my contributions.
+Further adaptations of this derivative must be distributed under CC BY-SA 4.0.
+
+
+OFFICIAL INSIGNIA NOTICE
+------------------------
+This design incorporates Saudi military insignia.
+Copyright licensing does not override applicable laws regarding official symbols, military insignia or their use.
